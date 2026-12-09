@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="Advanced Engineering Laboratory — университетская инженерная лаборатория. Оборудование, правила безопасности и подача заявки на доступ.">
+  <title>Advanced Engineering Laboratory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Advanced Engineering Laboratory — на главную">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">ADVANCED ENGINEERING<br><b>LABORATORY</b></span>
+      </a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="primary-nav">
+        <a href="#about">О лаборатории</a>
+        <a href="#spaces">Зоны и оборудование</a>
+        <a href="#rules">Правила</a>
+        <a class="nav-cta" href="#apply">Получить доступ <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> UNIVERSITY RESEARCH FACILITY</div>
+        <h1>Идеи становятся<br><em>инженерными решениями.</em></h1>
+        <p class="hero-copy">Пространство для проектирования, экспериментов и практической работы с современным инженерным оборудованием.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#apply">Подать заявку на доступ <span>↗</span></a>
+          <a class="text-link" href="#spaces">Исследовать лабораторию <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>03</strong><span>категории<br>пользователей</span></div>
+          <div><strong>02</strong><span>уровня<br>допуска</span></div>
+          <div><strong>01</strong><span>единая система<br>заявок</span></div>
+        </div>
+      </div>
+      <div class="hero-index">AEL / 2026</div>
+      <div class="hero-side-label">ENGINEERING · RESEARCH · DEVELOPMENT</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="container intro-layout">
+        <div>
+          <div class="section-kicker">01 / О ЛАБОРАТОРИИ</div>
+          <h2>От замысла<br>к <span class="accent-text">прототипу.</span></h2>
+        </div>
+        <div class="intro-text">
+          <p class="lead">Advanced Engineering Laboratory — учебно-исследовательская площадка для студентов старших курсов, магистрантов и аспирантов.</p>
+          <p>Здесь можно собирать и тестировать электронные устройства, создавать физические прототипы и работать с измерительным и производственным оборудованием. Доступ организован по предварительной заявке и зависит от выбранной рабочей зоны и пройденного инструктажа.</p>
+          <div class="info-line"><span class="line-icon">↗</span><span>Работа в лаборатории начинается с безопасного и ответственного использования оборудования.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="spaces section" id="spaces">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">02 / ПРОСТРАНСТВО И ОБОРУДОВАНИЕ</div><h2>Две зоны.<br><span class="muted-heading">Разные возможности.</span></h2></div>
+          <p>Выберите направление работы. Для каждой зоны предусмотрены собственные требования к допуску и подготовке.</p>
+        </div>
+
+        <div class="zone-grid">
+          <article class="zone-card">
+            <div class="zone-top"><span class="zone-number">ZONE 01</span><span class="zone-tag">БАЗОВЫЙ ДОПУСК</span></div>
+            <div class="zone-visual basic-visual" aria-hidden="true">
+              <div class="visual-cross"></div><div class="visual-circle"></div>
+              <div class="tool-shape tool-one"></div><div class="tool-shape tool-two"></div>
+              <span class="visual-caption">ELECTRONICS / PROTOTYPING</span>
+            </div>
+            <div class="zone-body">
+              <h3>Базовая зона</h3>
+              <p>Для учебных проектов, сборки электронных устройств, прототипирования и измерений.</p>
+              <div class="equipment-list">
+                <div><span class="equipment-symbol">01</span> Паяльные станции</div>
+                <div><span class="equipment-symbol">02</span> 3D-принтеры</div>
+                <div><span class="equipment-symbol">03</span> Измерительные приборы</div>
+              </div>
+              <div class="zone-requirement"><span>ДОПУСК</span><b>Базовый инструктаж</b></div>
+              <div class="zone-requirement"><span>КОМУ ДОСТУПНО</span><b>Студенты 3–4 курса, магистранты, аспиранты</b></div>
+            </div>
+          </article>
+
+          <article class="zone-card zone-card-dark">
+            <div class="zone-top"><span class="zone-number">ZONE 02</span><span class="zone-tag">РАСШИРЕННЫЙ ДОПУСК</span></div>
+            <div class="zone-visual machine-visual" aria-hidden="true">
+              <div class="machine-frame"><div class="machine-head"></div><div class="machine-bed"></div><div class="machine-leg"></div></div>
+              <div class="laser-line"></div>
+              <span class="visual-caption">CNC / LASER PROCESSING</span>
+            </div>
+            <div class="zone-body">
+              <h3>Станочная зона</h3>
+              <p>Для изготовления деталей и работы с оборудованием повышенной сложности.</p>
+              <div class="equipment-list">
+                <div><span class="equipment-symbol">01</span> ЧПУ-фрезер</div>
+                <div><span class="equipment-symbol">02</span> Лазерный резак</div>
+              </div>
+              <div class="zone-requirement"><span>ДОПУСК</span><b>Расширенный инструктаж</b></div>
+              <div class="zone-requirement"><span>КОМУ ДОСТУПНО</span><b>Магистранты и аспиранты</b></div>
+              <div class="capacity-note"><span class="capacity-dot"></span> Лимит: 10 одобренных заявок за семестр</div>
+            </div>
+          </article>
+        </div>
+        <p class="small-note">Расширенный инструктаж также покрывает требования базовой зоны.</p>
+      </div>
+    </section>
+
+    <section class="access section">
+      <div class="container access-layout">
+        <div>
+          <div class="section-kicker">03 / УСЛОВИЯ ДОПУСКА</div>
+          <h2>Подготовка<br>перед <span class="accent-text">работой.</span></h2>
+          <p class="access-description">Инструктаж подтверждает, что пользователь знаком с правилами безопасной работы. Срок его действия — один год с даты прохождения.</p>
+        </div>
+        <div class="access-table-wrap">
+          <table class="access-table">
+            <thead><tr><th>Категория пользователя</th><th>Базовая зона</th><th>Станочная зона</th></tr></thead>
+            <tbody>
+              <tr><td>Студент 3–4 курса</td><td><span class="table-yes">Доступна</span></td><td><span class="table-no">Недоступна</span></td></tr>
+              <tr><td>Магистрант</td><td><span class="table-yes">Доступна</span></td><td><span class="table-yes">Доступна</span></td></tr>
+              <tr><td>Аспирант</td><td><span class="table-yes">Доступна</span></td><td><span class="table-yes">Доступна</span></td></tr>
+            </tbody>
+          </table>
+          <div class="table-footnote"><span>i</span> Фактический допуск зависит от наличия действующего инструктажа нужного типа и решения сотрудника лаборатории.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules section" id="rules">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">04 / ПРАВИЛА ПОЛЬЗОВАНИЯ</div><h2>Безопасность —<br><span class="muted-heading">часть процесса.</span></h2></div>
+          <p>Каждый пользователь несёт ответственность за соблюдение требований лаборатории и сохранность оборудования.</p>
+        </div>
+        <div class="rules-grid">
+          <article class="rule-item"><span class="rule-index">01</span><div><h3>Работайте только в разрешённой зоне</h3><p>Используйте оборудование, указанное в одобренной заявке. Не переходите к станочной зоне без соответствующего допуска.</p></div></article>
+          <article class="rule-item"><span class="rule-index">02</span><div><h3>Пройдите необходимый инструктаж</h3><p>Перед началом работы убедитесь, что инструктаж нужного типа пройден и его годичный срок действия не истёк.</p></div></article>
+          <article class="rule-item"><span class="rule-index">03</span><div><h3>Соблюдайте инструкции оборудования</h3><p>Проверяйте рабочее место перед использованием. Не отключайте защитные механизмы и не работайте с неисправными устройствами.</p></div></article>
+          <article class="rule-item"><span class="rule-index">04</span><div><h3>Поддерживайте порядок</h3><p>После завершения работы выключите оборудование, уберите инструменты и оставьте рабочее место в надлежащем состоянии.</p></div></article>
+          <article class="rule-item"><span class="rule-index">05</span><div><h3>Сообщайте о проблемах</h3><p>Незамедлительно сообщайте сотруднику лаборатории о неисправностях, повреждениях и любых происшествиях.</p></div></article>
+          <article class="rule-item"><span class="rule-index">06</span><div><h3>Используйте оборудование ответственно</h3><p>Не передавайте свой допуск другим лицам и не допускайте к самостоятельной работе пользователей без разрешения.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section">
+      <div class="container">
+        <div class="section-kicker">05 / КАК ПОЛУЧИТЬ ДОСТУП</div>
+        <div class="process-heading"><h2>Четыре шага<br>до <span class="accent-text">лаборатории.</span></h2><p>Заявки принимаются онлайн. После отправки вы получите уведомление на указанную электронную почту.</p></div>
+        <div class="steps">
+          <div class="step"><span>01</span><h3>Заполните форму</h3><p>Укажите ФИО, университетскую почту, статус, рабочую зону и цель работы.</p></div>
+          <div class="step"><span>02</span><h3>Дождитесь проверки</h3><p>Система проверит сведения об инструктаже и передаст заявку сотрудникам.</p></div>
+          <div class="step"><span>03</span><h3>Получите решение</h3><p>Результат рассмотрения поступит письмом на вашу электронную почту.</p></div>
+          <div class="step"><span>04</span><h3>Приступайте к работе</h3><p>После одобрения согласуйте посещение и соблюдайте правила лаборатории.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="apply-section" id="apply">
+      <div class="container apply-inner">
+        <div class="apply-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="section-kicker">06 / ПОДАЧА ЗАЯВКИ</div>
+        <h2>Готовы начать<br><em>свой проект?</em></h2>
+        <p>Расскажите о своей задаче и выберите подходящую рабочую зону. Сотрудники лаборатории рассмотрят вашу заявку и направят ответ по электронной почте.</p>
+        <a class="button button-light apply-link" href="#" target="_blank" rel="noopener noreferrer">Перейти к форме заявки <span>↗</span></a>
+        <div class="apply-footnote">Подача заявки не означает автоматического предоставления доступа.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#top">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">ADVANCED ENGINEERING<br><b>LABORATORY</b></span>
+      </a>
+      <p>Пространство для инженерных идей,<br>исследований и практики.</p>
+      <a class="back-top" href="#top">Наверх ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Advanced Engineering Laboratory</span><span>UNIVERSITY RESEARCH FACILITY</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
