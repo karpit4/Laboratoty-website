@@ -1,5 +1,5 @@
 // Укажите здесь публичную ссылку на Airtable Form перед публикацией.
-const AIRTABLE_FORM_URL = "https://airtable.com/appBOL1mUoSc9zHMp/shrphqFx2B5NBKrYK";
+const AIRTABLE_FORM_URL = "https://forms.fillout.com/t/qe6C2oM4bqus";
 
 document.querySelectorAll(".apply-link").forEach((link) => {
   link.href = AIRTABLE_FORM_URL;
