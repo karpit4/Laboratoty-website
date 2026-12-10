@@ -28,4 +28,19 @@ nav.querySelectorAll("a").forEach((link) => {
   });
 });
 
+// Блок «Свободные места»: если таблица Airtable не загрузилась за 8 секунд, показываем запасное сообщение.
+const seatsFrame = document.getElementById("seats-frame");
+const seatsFallback = document.getElementById("seats-fallback");
+
+if (seatsFrame && seatsFallback) {
+  let seatsLoaded = false;
+  seatsFrame.addEventListener("load", () => {
+    seatsLoaded = true;
+    seatsFallback.hidden = true;
+  });
+  setTimeout(() => {
+    if (!seatsLoaded) seatsFallback.hidden = false;
+  }, 8000);
+}
+
 document.getElementById("year").textContent = new Date().getFullYear();
